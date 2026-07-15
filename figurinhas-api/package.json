@@ -1,0 +1,12 @@
+{
+  "name": "figurinhas-api",
+  "version": "1.0.0",
+  "description": "Shared storage API for figurinhas album tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
